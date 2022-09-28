@@ -1,1 +1,1 @@
-Welcome to the aCRF-fetch-and-listing wiki!
+[埋め込みコード例](https://github.com/nnh/aCRF-fetch-and-listing/wiki/%E5%9F%8B%E3%82%81%E8%BE%BC%E3%81%BF%E3%82%B3%E3%83%BC%E3%83%89%EF%BC%88%E4%BE%8B%EF%BC%89)
